@@ -234,7 +234,7 @@ export const TRANSLATIONS = {
         {
           name: "แพ็กเกจทำบัญชี SMEs",
           prefix: "",
-          price: "2,500",
+          price: "3,000",
           period: "บาท / เดือน",
           description: "เหมาะสำหรับบริษัทเริ่มต้น กิจการขนาดเล็ก เอกสารไม่เกิน 30 รายการ/เดือน",
           features: [
@@ -671,7 +671,7 @@ export const TRANSLATIONS = {
         {
           name: "SMEs Starter Package",
           prefix: "",
-          price: "2,500",
+          price: "3,000",
           period: "THB / Month",
           description: "Ideal for startups and small enterprises with up to 30 transaction documents per month.",
           features: [

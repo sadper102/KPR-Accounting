@@ -94,7 +94,7 @@ export const SERVICES = [
 export const PRICING_PACKAGES = [
   {
     name: "แพ็กเกจทำบัญชี SMEs",
-    price: "2,500",
+    price: "3,000",
     period: "บาท / เดือน",
     description: "เหมาะสำหรับบริษัทเริ่มต้น กิจการขนาดเล็ก เอกสารไม่เกิน 30 รายการ/เดือน",
     features: [
