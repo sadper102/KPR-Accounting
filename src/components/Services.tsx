@@ -13,6 +13,7 @@ import {
 import GlassCard from "./ui/GlassCard";
 import ScrollReveal from "./ui/ScrollReveal";
 import Button from "./ui/Button";
+import PortalBanner from "./PortalBanner";
 import { useLanguage } from "@/context/LanguageContext";
 
 const ICON_MAP: Record<string, React.ElementType> = {
@@ -103,6 +104,9 @@ export default function Services() {
             );
           })}
         </div>
+
+        {/* Customer Portal (50 Tawi system) */}
+        <PortalBanner />
 
         {/* Bottom Harmonized Dark Banner */}
         <ScrollReveal direction="up" delay={0.4}>

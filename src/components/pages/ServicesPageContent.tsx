@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import CTASection from "@/components/CTASection";
+import PortalBanner from "@/components/PortalBanner";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import Button from "@/components/ui/Button";
 import { useLanguage } from "@/context/LanguageContext";
@@ -117,6 +118,7 @@ export default function ServicesPageContent() {
               );
             })}
           </div>
+          <PortalBanner />
         </div>
       </section>
 

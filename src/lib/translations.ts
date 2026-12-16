@@ -12,6 +12,14 @@ export const TRANSLATIONS = {
       freeConsultBtn: "ปรึกษาฟรี",
       callUs: "โทร",
     },
+    portal: {
+      loginBtn: "เข้าสู่ระบบลูกค้า",
+      title: "ระบบออกใบ 50 ทวิออนไลน์ สำหรับลูกค้า KPR",
+      desc: "ออกหนังสือรับรองการหักภาษี ณ ที่จ่าย ดาวน์โหลดเป็น PDF และค้นหาใบที่ออกแล้วย้อนหลังได้ด้วยตัวเอง",
+      openBtn: "เข้าใช้งานระบบ",
+      note: "สมัครแล้วรอเจ้าหน้าที่เปิดสิทธิ์",
+      footerLink: "ระบบออกใบ 50 ทวิ",
+    },
     floating: {
       hotline: "สายด่วนปรึกษาบัญชี-ภาษี",
       hours: "เวลาทำการ: จันทร์ - ศุกร์: 09:00 - 18:00 น.",
@@ -447,6 +455,14 @@ export const TRANSLATIONS = {
       contact: "Contact Us",
       freeConsultBtn: "Free Consult",
       callUs: "Call",
+    },
+    portal: {
+      loginBtn: "Client Login",
+      title: "Online 50 Tawi Certificates for KPR Clients",
+      desc: "Issue withholding tax certificates, download them as PDF, and look up past certificates yourself.",
+      openBtn: "Open the system",
+      note: "After sign-up, our staff will activate your access",
+      footerLink: "50 Tawi Certificate System",
     },
     floating: {
       hotline: "Accounting & Tax Hotline",

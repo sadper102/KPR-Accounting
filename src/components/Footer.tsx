@@ -67,6 +67,11 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <a href={SITE_CONFIG.portalUrl} className="hover:text-[#C5A059] transition-colors">
+                  {t.portal.footerLink}
+                </a>
+              </li>
             </ul>
           </div>
 
