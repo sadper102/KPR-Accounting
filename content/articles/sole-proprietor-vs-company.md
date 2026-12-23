@@ -2,7 +2,7 @@
 title: "ควรจดบริษัทหรือทำธุรกิจในชื่อตัวเองต่อ เทียบภาษีและค่าใช้จ่าย"
 description: "เปรียบเทียบภาษีบุคคลธรรมดากับบริษัท SME พร้อมตัวอย่างกำไร 1 ล้านบาท และหน้าที่ที่เพิ่มขึ้นหลังจดบริษัท"
 category: "จดทะเบียนบริษัท"
-publishDate: "2027-02-10"
+publishDate: "2026-12-23"
 related:
   - after-company-registration
   - vat-registration-1-8-million

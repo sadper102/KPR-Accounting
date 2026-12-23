@@ -2,7 +2,7 @@
 title: "กำหนดส่งงบการเงินปี 2570 และค่าปรับถ้าส่งช้า"
 description: "ไทม์ไลน์ปิดงบสำหรับบริษัทที่สิ้นรอบบัญชี 31 ธันวาคม 2569 ตั้งแต่ประชุมผู้ถือหุ้น บอจ.5 ส่งงบ จนถึง ภ.ง.ด.50"
 category: "บัญชีและงบการเงิน"
-publishDate: "2027-02-17"
+publishDate: "2026-12-23"
 related:
   - dormant-company-financial-statement
   - change-accounting-firm

@@ -2,7 +2,7 @@
 title: "รายได้เกิน 1.8 ล้าน ต้องจด VAT เมื่อไร และจดแล้วต้องทำอะไรต่อ"
 description: "วิธีนับรายรับ 1.8 ล้านบาท กำหนดจด VAT ภายใน 30 วัน หน้าที่หลังจด และวิธีตั้งราคาไม่ให้กำไรหาย"
 category: "ภาษีมูลค่าเพิ่ม"
-publishDate: "2027-02-03"
+publishDate: "2026-12-23"
 related:
   - sole-proprietor-vs-company
   - withholding-tax-50-tawi

@@ -2,7 +2,7 @@
 title: "จดบริษัทเสร็จแล้วต้องทำอะไรต่อ เช็กลิสต์ 30 วันแรก"
 description: "เพิ่งได้หนังสือรับรองบริษัท ต้องเปิดบัญชี ทำบัญชี จด VAT และขึ้นทะเบียนประกันสังคมเมื่อไร พร้อมปฏิทินปีแรก"
 category: "จดทะเบียนบริษัท"
-publishDate: "2027-01-27"
+publishDate: "2026-12-23"
 related:
   - vat-registration-1-8-million
   - withholding-tax-50-tawi

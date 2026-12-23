@@ -2,7 +2,7 @@
 title: "เปลี่ยนสำนักงานบัญชี ต้องทำอย่างไร และต้องขอเอกสารอะไรคืน"
 description: "ขั้นตอนย้ายสำนักงานบัญชีไม่ให้งานสะดุด เช็กลิสต์เอกสารที่ต้องขอคืน และช่วงเวลาที่เหมาะกับการย้าย"
 category: "เลือกสำนักงานบัญชี"
-publishDate: "2027-01-13"
+publishDate: "2026-12-23"
 related:
   - financial-statement-deadline-2570
   - dormant-company-financial-statement

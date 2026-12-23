@@ -2,7 +2,7 @@
 title: "หัก ณ ที่จ่ายกี่เปอร์เซ็นต์ และต้องออกใบ 50 ทวิ เมื่อไร"
 description: "ตารางอัตราหัก ณ ที่จ่ายที่บริษัทใช้บ่อย วิธีคำนวณเมื่อมี VAT กำหนดนำส่ง และการออกใบ 50 ทวิ"
 category: "ภาษีหัก ณ ที่จ่าย"
-publishDate: "2027-01-13"
+publishDate: "2026-12-23"
 related:
   - payroll-deductions-2570
   - after-company-registration
