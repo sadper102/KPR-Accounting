@@ -22,6 +22,7 @@ export default function Navbar() {
     { name: t.nav.services, href: "/services" },
     { name: t.nav.pricing, href: "/pricing" },
     { name: t.nav.workflow, href: "/workflow" },
+    { name: t.nav.articles, href: "/articles" },
     { name: t.nav.contact, href: "/contact" },
   ];
 
@@ -118,14 +119,14 @@ export default function Navbar() {
             </Link>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden xl:flex items-center gap-1 2xl:gap-2">
+            <nav className="hidden xl:flex items-center gap-0.5 2xl:gap-1">
               {navLinks.map((link) => {
                 const active = isActive(link.href);
                 return (
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`px-3 py-2 text-sm font-bold transition-all rounded-lg whitespace-nowrap ${
+                    className={`px-2 2xl:px-2.5 py-2 text-sm font-bold transition-all rounded-lg whitespace-nowrap ${
                       active
                         ? "text-[#0D2240] bg-[#C5A059]/15 border-b-2 border-[#C5A059]"
                         : "text-[#0A1628] hover:text-[#94670A] hover:bg-slate-100"
