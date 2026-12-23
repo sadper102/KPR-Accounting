@@ -21,6 +21,7 @@ export default function Footer() {
     { name: t.nav.services, href: "/services" },
     { name: t.nav.pricing, href: "/pricing" },
     { name: t.nav.workflow, href: "/workflow" },
+    { name: t.nav.articles, href: "/articles" },
     { name: t.nav.contact, href: "/contact" },
   ];
 
