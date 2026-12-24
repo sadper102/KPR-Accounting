@@ -18,6 +18,7 @@ import PortalBanner from "@/components/PortalBanner";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 import Button from "@/components/ui/Button";
 import { useLanguage } from "@/context/LanguageContext";
+import type { ArticleLink } from "@/lib/articles";
 
 const ICON_MAP: Record<string, React.ElementType> = {
   accounting: Calculator,
@@ -28,7 +29,11 @@ const ICON_MAP: Record<string, React.ElementType> = {
   advisory: Users,
 };
 
-export default function ServicesPageContent() {
+export default function ServicesPageContent({
+  articles,
+}: {
+  articles: Record<string, ArticleLink[]>;
+}) {
   const { t } = useLanguage();
 
   return (
@@ -111,6 +116,26 @@ export default function ServicesPageContent() {
                           </li>
                         ))}
                       </ul>
+
+                      {articles[service.id]?.length > 0 && (
+                        <div className="mt-6 pt-5 border-t border-[#E2E8F0]">
+                          <div className="text-sm font-bold text-[#0D2240] mb-2">
+                            {t.articles.readMore}
+                          </div>
+                          <ul className="space-y-2">
+                            {articles[service.id].map((article) => (
+                              <li key={article.slug}>
+                                <Link
+                                  href={`/articles/${article.slug}`}
+                                  className="text-sm font-medium text-[#0D2240] underline decoration-[#C5A059] underline-offset-4 hover:text-[#94670A]"
+                                >
+                                  {article.title}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
                     </div>
 
                   </div>

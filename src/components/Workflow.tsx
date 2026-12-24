@@ -21,7 +21,7 @@ export default function Workflow() {
           
           <ScrollReveal direction="up" delay={0.1}>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0D2240] mt-4 mb-6 leading-tight [text-wrap:balance]">
-              {t.workflow.title} <span className="text-[#C5A059] whitespace-nowrap">{t.workflow.titleHighlight}</span> {t.workflow.titleEnd}
+              {t.workflow.title} <span className="text-[#C5A059] sm:whitespace-nowrap">{t.workflow.titleHighlight}</span> {t.workflow.titleEnd}
             </h2>
           </ScrollReveal>
 

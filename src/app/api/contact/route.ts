@@ -1,29 +1,64 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
+import { escapeHtml } from "@/lib/escapeHtml";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 30;
 
+const MAX_LENGTH = { name: 200, phone: 50, email: 200, service: 50, message: 5000 };
+
+// Best effort: each server instance counts on its own, so this slows spam
+// down but is not a hard limit.
+const RATE_LIMIT = 5;
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const recentRequests = new Map<string, number[]>();
+
+function isRateLimited(ip: string): boolean {
+  const now = Date.now();
+  for (const [key, times] of recentRequests) {
+    if (now - times[times.length - 1] > RATE_WINDOW_MS) recentRequests.delete(key);
+  }
+  const times = (recentRequests.get(ip) ?? []).filter((t) => now - t <= RATE_WINDOW_MS);
+  if (times.length >= RATE_LIMIT) return true;
+  recentRequests.set(ip, [...times, now]);
+  return false;
+}
+
+/** The form turns these codes into a message in the visitor's language. */
+function fail(error: "invalid" | "rate_limited" | "send_failed", status: number) {
+  return NextResponse.json({ error }, { status });
+}
+
 export async function POST(req: Request) {
+  let body: Record<string, unknown>;
   try {
-    const body = await req.json();
-    const { name, phone, email, service, message } = body;
+    body = await req.json();
+  } catch {
+    return fail("invalid", 400);
+  }
+  if (!body || typeof body !== "object") return fail("invalid", 400);
 
-    // Validate required fields
-    if (!name || typeof name !== "string" || !name.trim()) {
-      return NextResponse.json(
-        { error: "กรุณาระบุชื่อผู้ติดต่อ" },
-        { status: 400 }
-      );
-    }
+  const field = (key: keyof typeof MAX_LENGTH) =>
+    typeof body[key] === "string" ? (body[key] as string).trim() : "";
+  const name = field("name").replace(/\s+/g, " ");
+  const phone = field("phone");
+  const email = field("email");
+  const service = field("service");
+  const message = field("message");
 
-    if (!phone || typeof phone !== "string" || !phone.trim()) {
-      return NextResponse.json(
-        { error: "กรุณาระบุเบอร์โทรศัพท์สำหรับติดต่อกลับ" },
-        { status: 400 }
-      );
-    }
+  const tooLong = Object.entries({ name, phone, email, service, message }).some(
+    ([key, value]) => value.length > MAX_LENGTH[key as keyof typeof MAX_LENGTH]
+  );
+  const badEmail = email !== "" && !/^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/.test(email);
+  // "fax_number" is hidden from people, so only bots fill it in.
+  if (!name || !phone || tooLong || badEmail || body.fax_number) {
+    return fail("invalid", 400);
+  }
 
+  const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
+  if (isRateLimited(ip)) return fail("rate_limited", 429);
+
+  try {
     const smtpHost = process.env.SMTP_HOST || "smtp.hostinger.com";
     const smtpPort = Number(process.env.SMTP_PORT) || 465;
     const smtpSecure = process.env.SMTP_SECURE === "true" || smtpPort === 465;
@@ -33,10 +68,7 @@ export async function POST(req: Request) {
 
     if (!smtpPass) {
       console.error("SMTP_PASS is not configured in environment variables.");
-      return NextResponse.json(
-        { error: "ยังไม่ได้ตั้งค่ารหัสผ่านอีเมลของระบบ (SMTP_PASS) ใน Vercel Environment Variables" },
-        { status: 500 }
-      );
+      return fail("send_failed", 500);
     }
 
     // Configure Nodemailer transporter with Hostinger SMTP
@@ -72,7 +104,7 @@ export async function POST(req: Request) {
     const mailOptions = {
       from: `"แบบฟอร์ม KPR Website" <${smtpUser}>`,
       to: receiverEmail,
-      replyTo: email && email.trim() ? `${name} <${email.trim()}>` : undefined,
+      replyTo: email ? { name, address: email } : undefined,
       subject: `[ติดต่อจากเว็บไซต์] คุณ${name} - สนใจ${selectedService}`,
       text: `มีข้อความติดต่อใหม่จากเว็บไซต์ KPR Accounting:\n\nชื่อผู้ติดต่อ: ${name}\nเบอร์โทร: ${phone}\nอีเมล: ${email || "ไม่ได้ระบุ"}\nบริการที่สนใจ: ${selectedService}\nข้อความ: ${message || "-"}\n\nส่งเมื่อ: ${formattedDate}`,
       html: `
@@ -107,24 +139,24 @@ export async function POST(req: Request) {
               <table>
                 <tr>
                   <td class="label">ชื่อผู้ติดต่อ:</td>
-                  <td class="val"><strong style="color: #0D2240; font-size: 15px;">${name}</strong></td>
+                  <td class="val"><strong style="color: #0D2240; font-size: 15px;">${escapeHtml(name)}</strong></td>
                 </tr>
                 <tr>
                   <td class="label">เบอร์โทรศัพท์:</td>
-                  <td class="val"><a href="tel:${phone}" style="color: #0D2240; font-weight: 700; text-decoration: none;">${phone}</a></td>
+                  <td class="val"><a href="tel:${escapeHtml(phone)}" style="color: #0D2240; font-weight: 700; text-decoration: none;">${escapeHtml(phone)}</a></td>
                 </tr>
                 <tr>
                   <td class="label">อีเมลลูกค้า:</td>
-                  <td class="val">${email ? `<a href="mailto:${email}" style="color: #2563eb; text-decoration: underline;">${email}</a>` : '<span style="color: #94a3b8;">ไม่ได้ระบุ</span>'}</td>
+                  <td class="val">${email ? `<a href="mailto:${escapeHtml(email)}" style="color: #2563eb; text-decoration: underline;">${escapeHtml(email)}</a>` : '<span style="color: #94a3b8;">ไม่ได้ระบุ</span>'}</td>
                 </tr>
                 <tr>
                   <td class="label">บริการที่สนใจ:</td>
-                  <td class="val"><span class="badge">${selectedService}</span></td>
+                  <td class="val"><span class="badge">${escapeHtml(selectedService)}</span></td>
                 </tr>
                 <tr>
                   <td class="label">ข้อความติดต่อ:</td>
                   <td class="val">
-                    <div class="msg-box">${message ? message : "ไม่มีข้อความเพิ่มเติม"}</div>
+                    <div class="msg-box">${message ? escapeHtml(message) : "ไม่มีข้อความเพิ่มเติม"}</div>
                   </td>
                 </tr>
                 <tr>
@@ -134,9 +166,9 @@ export async function POST(req: Request) {
               </table>
 
               ${
-                email && email.trim()
+                email
                   ? `<div class="tip">
-                      💡 <strong>สะดวกยิ่งขึ้น:</strong> คุณสามารถกดปุ่ม <strong>Reply (ตอบกลับ)</strong> ในโปรแกรมอีเมลของคุณได้เลย ข้อความจะส่งตรงไปยังลูกค้าที่ <strong>${email}</strong>
+                      💡 <strong>สะดวกยิ่งขึ้น:</strong> คุณสามารถกดปุ่ม <strong>Reply (ตอบกลับ)</strong> ในโปรแกรมอีเมลของคุณได้เลย ข้อความจะส่งตรงไปยังลูกค้าที่ <strong>${escapeHtml(email)}</strong>
                     </div>`
                   : ""
               }
@@ -156,15 +188,8 @@ export async function POST(req: Request) {
       success: true,
       message: "ข้อความถูกส่งไปยังทีมงานเรียบร้อยแล้ว",
     });
-  } catch (error: any) {
+  } catch (error) {
     console.error("Error sending email via Hostinger SMTP:", error);
-    return NextResponse.json(
-      {
-        error:
-          error?.message ||
-          "เกิดข้อผิดพลาดในการเชื่อมต่อส่งอีเมล กรุณาลองใหม่อีกครั้งหรือติดต่อทาง LINE",
-      },
-      { status: 500 }
-    );
+    return fail("send_failed", 500);
   }
 }

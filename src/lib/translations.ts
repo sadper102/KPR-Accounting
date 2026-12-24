@@ -438,6 +438,11 @@ export const TRANSLATIONS = {
       contactInfo: "ข้อมูลติดต่อ",
       backToTop: "กลับสู่ด้านบน",
     },
+    articles: {
+      heading: "บทความที่น่าอ่าน",
+      viewAll: "ดูบทความทั้งหมด",
+      readMore: "อ่านเพิ่มเติม",
+    },
     cta: {
       badge: "มาตรฐานวิชาชีพ CPA",
       title: "พร้อมเริ่มต้นวางระบบบัญชีและภาษีอย่างมั่นใจ?",
@@ -883,6 +888,11 @@ export const TRANSLATIONS = {
       mainServices: "Main Services",
       contactInfo: "Contact Info",
       backToTop: "Back to Top",
+    },
+    articles: {
+      heading: "Helpful articles (in Thai)",
+      viewAll: "View all articles",
+      readMore: "Read more (in Thai)",
     },
     cta: {
       badge: "CPA Professional Standard",

@@ -70,7 +70,7 @@ export default function Hero() {
                 <div className="relative executive-card rounded-2xl overflow-hidden p-3 border border-slate-300 bg-white shadow-xl">
                   <div className="relative h-[380px] sm:h-[460px] lg:h-[480px] w-full rounded-xl overflow-hidden">
                     <Image
-                      src="/images/hero.png"
+                      src="/images/hero.webp"
                       alt={t.hero.imageAlt}
                       fill
                       className="object-cover object-center"

@@ -23,7 +23,7 @@ export default function Pricing() {
           
           <ScrollReveal direction="up" delay={0.1}>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0D2240] mt-4 mb-6 leading-tight [text-wrap:balance]">
-              {t.pricing.title} <span className="text-[#C5A059] whitespace-nowrap">{t.pricing.titleHighlight}</span>
+              {t.pricing.title} <span className="text-[#C5A059] sm:whitespace-nowrap">{t.pricing.titleHighlight}</span>
             </h2>
           </ScrollReveal>
 

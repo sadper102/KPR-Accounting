@@ -146,7 +146,7 @@ export default function RootLayout({
         <LanguageProvider>
           <FloatingContact />
           <Navbar />
-          <main className="min-h-screen">
+          <main className="min-h-screen overflow-x-clip">
             {children}
           </main>
           <Footer />
