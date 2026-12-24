@@ -32,6 +32,23 @@ export default function Contact() {
     service: "accounting",
     message: "",
   });
+  const [faxNumber, setFaxNumber] = useState("");
+
+  const errorText = (code?: string) => {
+    if (code === "invalid") {
+      return lang === "th"
+        ? "กรุณาตรวจสอบชื่อ เบอร์โทร และอีเมลอีกครั้ง"
+        : "Please check your name, phone number and email.";
+    }
+    if (code === "rate_limited") {
+      return lang === "th"
+        ? `ส่งข้อความหลายครั้งเกินไป กรุณารอสักครู่ หรือโทร ${SITE_CONFIG.phone}`
+        : `Too many messages. Please wait a while or call ${SITE_CONFIG.phone}.`;
+    }
+    return lang === "th"
+      ? `กรุณาลองใหม่อีกครั้ง โทร ${SITE_CONFIG.phone} หรือติดต่อทาง LINE`
+      : `Please try again, call ${SITE_CONFIG.phone}, or contact us on LINE.`;
+  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -42,18 +59,13 @@ export default function Contact() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, fax_number: faxNumber }),
       });
 
-      const data = await res.json();
-
       if (!res.ok) {
-        throw new Error(
-          data.error ||
-            (lang === "th"
-              ? "เกิดข้อผิดพลาดในการส่งข้อความ กรุณาลองใหม่อีกครั้ง"
-              : "Failed to send message. Please try again.")
-        );
+        const data = await res.json().catch(() => null);
+        setErrorMessage(errorText(data?.error));
+        return;
       }
 
       setSubmitted(true);
@@ -67,13 +79,8 @@ export default function Contact() {
       setTimeout(() => {
         setSubmitted(false);
       }, 7000);
-    } catch (err: any) {
-      setErrorMessage(
-        err?.message ||
-          (lang === "th"
-            ? "เกิดข้อผิดพลาดในการส่งข้อมูล กรุณาลองใหม่อีกครั้ง"
-            : "Failed to send message. Please try again.")
-      );
+    } catch {
+      setErrorMessage(errorText());
     } finally {
       setIsSubmitting(false);
     }
@@ -93,7 +100,7 @@ export default function Contact() {
           
           <ScrollReveal direction="up" delay={0.1}>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0D2240] mt-4 mb-6 leading-tight [text-wrap:balance]">
-              {t.contact.title} <span className="text-[#C5A059] whitespace-nowrap">{t.contact.titleHighlight}</span>
+              {t.contact.title} <span className="text-[#C5A059] sm:whitespace-nowrap">{t.contact.titleHighlight}</span>
             </h2>
           </ScrollReveal>
 
@@ -315,6 +322,18 @@ export default function Contact() {
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-5">
+                    {/* Spam trap: hidden from people, filled in by bots. */}
+                    <div className="hidden" aria-hidden="true">
+                      <input
+                        type="text"
+                        name="fax_number"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        value={faxNumber}
+                        onChange={(e) => setFaxNumber(e.target.value)}
+                      />
+                    </div>
+
                     {errorMessage && (
                       <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-xl text-sm flex items-start gap-3 animate-fade-in">
                         <AlertCircle className="w-5 h-5 shrink-0 text-red-500 mt-0.5" />
@@ -394,6 +413,7 @@ export default function Contact() {
                       </label>
                       <textarea
                         rows={4}
+                        maxLength={5000}
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                         placeholder={t.contact.messagePlaceholder}

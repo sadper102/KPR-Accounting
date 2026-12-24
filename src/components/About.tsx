@@ -30,7 +30,7 @@ export default function About() {
           
           <ScrollReveal direction="up" delay={0.1}>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0D2240] mt-4 mb-6 leading-tight [text-wrap:balance]">
-              {t.about.title} <span className="text-[#C5A059] whitespace-nowrap">{t.about.titleHighlight}</span>
+              {t.about.title} <span className="text-[#C5A059] sm:whitespace-nowrap">{t.about.titleHighlight}</span>
             </h2>
           </ScrollReveal>
 

@@ -15,6 +15,8 @@ export interface Article {
   body: string;
 }
 
+export type ArticleLink = Pick<Article, "slug" | "title" | "description" | "category">;
+
 const ARTICLES_DIR = path.join(process.cwd(), "content", "articles");
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -69,4 +71,15 @@ export function getPublishedArticles(): Article[] {
       (a, b) =>
         b.publishDate.localeCompare(a.publishDate) || a.slug.localeCompare(b.slug)
     );
+}
+
+/** Published articles among the given slugs, in the given order. */
+export function getArticleLinks(slugs: string[]): ArticleLink[] {
+  const published = getPublishedArticles();
+  return slugs.flatMap((slug) => {
+    const article = published.find((a) => a.slug === slug);
+    if (!article) return [];
+    const { title, description, category } = article;
+    return [{ slug, title, description, category }];
+  });
 }
