@@ -16,7 +16,7 @@ const ARTICLES_BY_SERVICE: Record<string, string[]> = {
 export const metadata: Metadata = {
   title: "บริการของเรา | รับทำบัญชี วางแผนภาษี จดทะเบียน ตรวจสอบบัญชี",
   description:
-    "บริการด้านบัญชี ภาษีอากร ตรวจสอบบัญชี จดทะเบียนบริษัทครบวงจร โดยผู้สอบบัญชีรับอนุญาต (CPA) บริษัท เคพีอาร์ แอคเคาน์ติ้ง จำกัด",
+    "บริการทำบัญชี ยื่นภาษี จดทะเบียนบริษัท ประกันสังคมและเงินเดือน โดย KPR ACCOUNTING ศรีนครินทร์",
   alternates: { canonical: "/services" },
 };
 
