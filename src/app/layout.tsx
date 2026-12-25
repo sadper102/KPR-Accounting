@@ -100,7 +100,7 @@ export default function RootLayout({
     "@type": "AccountingService",
     "name": "KPR ACCOUNTING",
     "alternateName": "บริษัท เคพีอาร์ แอคเคาน์ติ้ง จำกัด",
-    "description": "บริการทำบัญชี วางแผนภาษี ตรวจสอบบัญชี และจดทะเบียนบริษัทครบวงจร โดยทีมงานผู้สอบบัญชีรับอนุญาต (CPA) และนักบัญชีมืออาชีพ",
+    "description": "บริการทำบัญชี ยื่นภาษี วางแผนภาษี และจดทะเบียนบริษัท โดยทีมที่มีประสบการณ์บัญชีกว่า 20 ปี",
     "url": "https://kpraccount.com/",
     "logo": "https://kpraccount.com/images/logo.png",
     "image": "https://kpraccount.com/images/hero.png",

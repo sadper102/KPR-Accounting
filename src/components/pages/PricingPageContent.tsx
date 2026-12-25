@@ -26,22 +26,12 @@ export default function PricingPageContent() {
       {/* Main Pricing Cards Grid */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto items-stretch">
             {t.pricing.packages.map((pkg, index) => (
               <div
                 key={index}
-                className={`bg-white rounded-3xl p-8 sm:p-10 border transition-all flex flex-col justify-between relative ${
-                  pkg.popular
-                    ? "border-2 border-[#0D2240] shadow-xl ring-4 ring-[#0D2240]/5"
-                    : "border-[#E2E8F0] shadow-sm hover:border-[#C5A059]/40"
-                }`}
+                className="bg-white rounded-3xl p-8 sm:p-10 border transition-all flex flex-col justify-between border-[#E2E8F0] shadow-sm hover:border-[#C5A059]/40"
               >
-                {pkg.popular && (
-                  <div className="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full bg-[#0D2240] text-[#C5A059] text-xs font-bold tracking-wider uppercase shadow-md whitespace-nowrap">
-                    {t.pricing.popularBadge}
-                  </div>
-                )}
-
                 <div>
                   <h3 className="text-xl sm:text-2xl font-bold text-[#0D2240] mb-2">
                     {pkg.name}
@@ -79,12 +69,15 @@ export default function PricingPageContent() {
                       </div>
                     ))}
                   </div>
+                  {pkg.note && (
+                    <p className="text-[#475569] text-xs sm:text-sm -mt-4 mb-8">{pkg.note}</p>
+                  )}
                 </div>
 
                 {/* CTA Button */}
                 <Button
                   href="/contact"
-                  variant={pkg.popular ? "navy" : "outline"}
+                  variant="outline"
                   size="md"
                   className="w-full justify-center font-bold"
                 >

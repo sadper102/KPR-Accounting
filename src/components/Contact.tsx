@@ -203,7 +203,7 @@ export default function Contact() {
                     </div>
                     <p className="text-xs text-[#64748B] font-medium mb-3">
                       {lang === "th"
-                        ? "ปรึกษาทีมงานผู้สอบบัญชีและภาษีได้สะดวกรวดเร็ว"
+                        ? "ปรึกษาทีมงานบัญชีและภาษีได้สะดวกรวดเร็ว"
                         : "Connect with our accounting and tax team directly"}
                     </p>
                     <a
@@ -307,7 +307,7 @@ export default function Contact() {
                   {t.contact.formTitle}
                 </h3>
                 <p className="text-[#475569] text-sm mb-8 font-normal">
-                  {lang === "th" ? "กรอกรายละเอียดเบื้องต้น ทีมงานจะติดต่อกลับภายใน 24 ชั่วโมง" : "Fill out your details below and our CPA team will respond within 24 hours."}
+                  {lang === "th" ? "กรอกรายละเอียดเบื้องต้น ทีมงานจะติดต่อกลับภายใน 24 ชั่วโมง" : "Fill out your details below and our team will respond within 24 hours."}
                 </p>
 
                 {submitted ? (

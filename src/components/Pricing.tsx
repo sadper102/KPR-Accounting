@@ -35,22 +35,12 @@ export default function Pricing() {
         </div>
 
         {/* Pricing Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto items-stretch">
           {t.pricing.packages.map((pkg, idx) => (
             <ScrollReveal key={idx} direction="up" delay={0.1 * idx}>
               <div
-                className={`executive-card rounded-2xl p-8 flex flex-col justify-between h-full relative ${
-                  pkg.popular
-                    ? "border-2 border-[#0D2240] shadow-xl bg-white scale-105 z-10"
-                    : "bg-white border border-[#E2E8F0] shadow-xs"
-                }`}
+                className="executive-card rounded-2xl p-8 flex flex-col justify-between h-full bg-white border border-[#E2E8F0] shadow-xs"
               >
-                {pkg.popular && (
-                  <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#0D2240] text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-md whitespace-nowrap">
-                    {t.pricing.popularBadge}
-                  </div>
-                )}
-
                 <div>
                   <h3 className="text-xl font-bold text-[#0D2240] mb-2">
                     {pkg.name}
@@ -85,11 +75,14 @@ export default function Pricing() {
                       </li>
                     ))}
                   </ul>
+                  {pkg.note && (
+                    <p className="text-[#475569] text-xs sm:text-sm -mt-4 mb-8">{pkg.note}</p>
+                  )}
                 </div>
 
                 <Button
                   href="#contact"
-                  variant={pkg.popular ? "navy" : "outline"}
+                  variant="outline"
                   size="md"
                   className="w-full font-bold"
                 >

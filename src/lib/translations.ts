@@ -27,14 +27,14 @@ export const TRANSLATIONS = {
       consultNow: "ปรึกษาฟรี",
     },
     hero: {
-      badge: "สำนักงานบัญชีและภาษีคุณภาพวิชาชีพ (CPA)",
+      badge: "สำนักงานบัญชีและภาษี ประสบการณ์กว่า 20 ปี",
       title: "รับทำบัญชีและภาษี",
-      titleHighlight: "โดย CPA ที่ศรีนครินทร์",
+      titleHighlight: "ที่ศรีนครินทร์ กรุงเทพฯ",
       titleEnd: "ดูแลธุรกิจ SMEs ครบวงจร",
       slogan: "ยึดมั่นความถูกต้อง การบัญชีและภาษี เพื่อความมั่นคงของธุรกิจคุณ",
       imageAlt: "สำนักงานบัญชีและภาษี KPR ACCOUNTING ศรีนครินทร์ สวนหลวง กรุงเทพ",
       subtitle:
-        "บริการทำบัญชี วางแผนภาษี ตรวจสอบบัญชี และจดทะเบียนบริษัทครบวงจร โดยทีมงานผู้สอบบัญชีรับอนุญาต (CPA) และนักบัญชีมืออาชีพ ป้องกันความเสี่ยงทางภาษีและบริหารจัดการอย่างถูกต้องแม่นยำ",
+        "บริการทำบัญชี ยื่นภาษี วางแผนภาษี และจดทะเบียนบริษัท โดยทีมที่มีประสบการณ์บัญชีกว่า 20 ปี",
       ctaConsult: "ขอคำปรึกษาเบื้องต้นฟรี",
       ctaPricing: "ดูค่าบริการ",
       badgeTitle: "KPR ACCOUNTING",
@@ -72,7 +72,7 @@ export const TRANSLATIONS = {
       values: [
         {
           title: "ความน่าเชื่อถือวิชาชีพ",
-          desc: "บริหารงานโดยผู้สอบบัญชีรับอนุญาต (CPA) และทีมนักบัญชีมืออาชีพที่มีประสบการณ์ยาวนาน",
+          desc: "ดูแลโดยทีมที่มีประสบการณ์บัญชีกว่า 20 ปี",
         },
         {
           title: "ที่ปรึกษาเฉพาะราย",
@@ -90,7 +90,7 @@ export const TRANSLATIONS = {
       profileP2:
         "เราเชื่อว่าระบบบัญชีที่ดีไม่ได้มีไว้เพียงเพื่อยื่นภาษีตามหน้าที่เท่านั้น แต่คือเครื่องมือเชิงกลยุทธ์ที่สำคัญที่สุดในการบริหารงาน และการสร้างความน่าเชื่อถือให้กับสถาบันการเงินและคู่ค้า",
       profileP3:
-        "ด้วยทีมงานผู้มีความรู้ความสามารถ ทั้งผู้สอบบัญชีรับอนุญาต (CPA) และผู้เชี่ยวชาญด้านภาษีอากร เราพร้อมให้คำปรึกษาและดำเนินงานอย่างถูกต้องตามกฎหมายในทุกมิติ",
+        "ทีมงานของเรามีประสบการณ์บัญชีและภาษีกว่า 20 ปี พร้อมให้คำปรึกษาและดูแลงานให้เป็นไปตามกฎหมาย",
       taxIdLabel: "เลขทะเบียนนิติบุคคล / เลขประจำตัวผู้เสียภาษี",
       statusLabel: "สถานะทางวิชาชีพ",
       statusVal: "ขึ้นทะเบียนกับสภาวิชาชีพบัญชี ในพระบรมราชูปถัมภ์ (FAP)",
@@ -102,7 +102,7 @@ export const TRANSLATIONS = {
       missionTitle: "พันธกิจ (Mission)",
       missionPoints: [
         "จัดทำบัญชีตามมาตรฐานการรายงานทางการเงิน (TFRS) อย่างถูกต้องตามกฎหมาย",
-        "วางแผนภาษีอย่างรัดกุม ให้ธุรกิจได้รับสิทธิประโยชน์ทางภาษีสูงสุดโดยไร้ความเสี่ยง",
+        "วางแผนภาษีให้เหมาะกับธุรกิจและเป็นไปตามกฎหมาย",
         "เป็นที่ปรึกษาที่เข้าถึงง่าย ตอบคำถามรวดเร็ว และร่วมแก้ปัญหาเคียงข้างผู้บริหาร",
         "รักษาความลับและข้อมูลทางการค้าของลูกค้าด้วยสัญญารักษาความลับ (NDA) และระบบความปลอดภัยระดับสูง",
       ],
@@ -119,7 +119,7 @@ export const TRANSLATIONS = {
       scopeTitle: "ขอบเขตการดำเนินงานและรายละเอียดบริการ:",
       trustTitle: "มั่นใจในมาตรฐานวิชาชีพทุกขั้นตอน",
       trustSubtitle:
-        "เราลงนามในสัญญารักษาความลับ (NDA) และสัญญาว่าจ้างชัดเจนก่อนเริ่มงานทุกครั้ง พร้อมทีมผู้สอบบัญชีรับอนุญาต (CPA) กำกับดูแลอย่างใกล้ชิด",
+        "เราลงนามในสัญญารักษาความลับ (NDA) และสัญญาว่าจ้างชัดเจนก่อนเริ่มงานทุกครั้ง พร้อมทีมงานดูแลอย่างใกล้ชิด",
       ctaTitle: "ต้องการคำแนะนำว่าธุรกิจของคุณเหมาะกับบริการรูปแบบใด?",
       ctaSubtitle: "ปรึกษาทีมผู้เชี่ยวชาญของ KPR ACCOUNTING ฟรีวันนี้ เพื่อรับแผนบริการที่คุ้มค่าและตรงจุดที่สุด",
       list: [
@@ -187,8 +187,8 @@ export const TRANSLATIONS = {
         {
           id: "audit",
           title: "บริการตรวจสอบบัญชี (Audit & Assurance)",
-          highlight: "รับรองโดย CPA",
-          shortDesc: "ตรวจสอบงบการเงินประจำปีโดยผู้สอบบัญชีรับอนุญาต (CPA) ออกรายงานตามมาตรฐานวิชาชีพ",
+          highlight: "สอบบัญชีโดย CPA",
+          shortDesc: "ตรวจสอบงบการเงินประจำปีโดยผู้สอบบัญชีรับอนุญาต (CPA)",
           features: [
             "ตรวจสอบงบการเงินประจำปีโดย CPA มืออาชีพ",
             "ประเมินระบบการควบคุมภายในทางการเงิน",
@@ -231,7 +231,6 @@ export const TRANSLATIONS = {
       title: "แพ็กเกจราคาโปร่งใส",
       titleHighlight: "ไม่มีค่าใช้จ่ายแอบแฝง",
       subtitle: "เลือกแพ็กเกจที่เหมาะสมกับขนาดและขอบเขตธุรกิจของคุณ ตกลงค่างานชัดเจนล่วงหน้าก่อนเริ่มงาน",
-      popularBadge: "แพ็กเกจยอดนิยม",
       chooseBtn: "เลือกแพ็กเกจนี้",
       addOnTitle: "บริการเสริมและงานทะเบียนพิเศษ",
       addOnSubtitle: "เลือกใช้บริการเฉพาะทางเพิ่มเติมได้ตามความต้องการของธุรกิจ",
@@ -242,32 +241,17 @@ export const TRANSLATIONS = {
       packages: [
         {
           name: "แพ็กเกจทำบัญชี SMEs",
-          prefix: "",
+          prefix: "เริ่มต้น",
           price: "3,000",
           period: "บาท / เดือน",
-          description: "เหมาะสำหรับบริษัทเริ่มต้น กิจการขนาดเล็ก เอกสารไม่เกิน 30 รายการ/เดือน",
+          description: "ราคาเริ่มต้นสำหรับเอกสารไม่เกิน 30 รายการ/เดือน ถ้ามีมากกว่านี้ ทักมาคุยกันก่อน เราประเมินราคาให้ฟรี",
           features: [
             "บันทึกบัญชีประจำเดือนครบถ้วน",
             "ยื่นแบบภาษีประจำเดือน (ภ.พ.30, ภ.ง.ด.1,3,53)",
             "ขึ้นทะเบียนผู้ทำบัญชีตามกฎหมาย",
             "ให้คำปรึกษาทางภาษีเบื้องต้นฟรี",
           ],
-          popular: false,
-        },
-        {
-          name: "แพ็กเกจทำบัญชี & ภาษี ครบวงจร",
-          prefix: "",
-          price: "4,500",
-          period: "บาท / เดือน",
-          description: "เหมาะสำหรับบริษัทเติบโต กิจการจด VAT เอกสาร 31-80 รายการ/เดือน",
-          features: [
-            "บันทึกบัญชี & ปิดงบประจำเดือน",
-            "ยื่นแบบภาษีทุกประเภทประจำเดือน/ครึ่งปี/ปี",
-            "จัดทำรายงานงบทดลองเสนอผู้บริหาร",
-            "วางแผนภาษีประจำปีเพื่อประหยัดสูงสุด",
-            "ให้คำปรึกษาและเตรียมเอกสารกรณีถูกตรวจสอบภาษี",
-          ],
-          popular: true,
+          note: "* ไม่รวมปิดงบปลายปี ประกันสังคม และค่าสอบบัญชี",
         },
         {
           name: "จดทะเบียนบริษัทครบชุด",
@@ -282,7 +266,6 @@ export const TRANSLATIONS = {
             "ฟรี ตรายางบริษัทมาตรฐาน 1 ตัว",
             "ฟรี ให้คำปรึกษาภาษีเดือนแรก",
           ],
-          popular: false,
         },
       ],
       addOns: [
@@ -307,7 +290,7 @@ export const TRANSLATIONS = {
         },
         {
           q: "ระหว่างสัญญา สามารถปรึกษาเรื่องภาษีได้ตลอดเวลาหรือไม่?",
-          a: "ลูกค้าที่ใช้บริการรายเดือนกับเรา สามารถโทรหรือทักสอบถามข้อสงสัยด้านบัญชีและภาษีกับทีมงานและผู้สอบบัญชีได้ตลอดเวลาทำการ โดยไม่มีค่าใช้จ่ายเพิ่มเติม",
+          a: "ลูกค้าที่ใช้บริการรายเดือนกับเรา สามารถโทรหรือทักสอบถามข้อสงสัยด้านบัญชีและภาษีกับทีมงานได้ตลอดเวลาทำการ โดยไม่มีค่าใช้จ่ายเพิ่มเติม",
         },
       ],
     },
@@ -388,7 +371,7 @@ export const TRANSLATIONS = {
         {
           date: "ภายใน พ.ค.",
           type: "ภ.ง.ด.50 & ยื่นงบ DBD",
-          desc: "ปิดงบการเงินประจำปี ผ่านการตรวจสอบโดย CPA ยื่นภาษีประจำปีและนำส่งงบต่อกระทรวงพาณิชย์",
+          desc: "ปิดงบการเงินประจำปี ตรวจสอบโดยผู้สอบบัญชีรับอนุญาต (CPA) ยื่นภาษีประจำปีและนำส่งงบต่อกระทรวงพาณิชย์",
         },
       ],
     },
@@ -444,9 +427,9 @@ export const TRANSLATIONS = {
       readMore: "อ่านเพิ่มเติม",
     },
     cta: {
-      badge: "มาตรฐานวิชาชีพ CPA",
+      badge: "ปรึกษาครั้งแรกฟรี",
       title: "พร้อมเริ่มต้นวางระบบบัญชีและภาษีอย่างมั่นใจ?",
-      subtitle: "ปรึกษาผู้สอบบัญชีรับอนุญาต (CPA) และทีมนักบัญชีมืออาชีพ ฟรีไม่มีค่าใช้จ่ายเบื้องต้น",
+      subtitle: "ปรึกษาทีมบัญชีของเราครั้งแรกฟรี",
       consultBtn: "ปรึกษาฟรี / ขอใบเสนอราคา",
       callBtn: "โทร",
     },
@@ -477,14 +460,14 @@ export const TRANSLATIONS = {
       consultNow: "Free Consult",
     },
     hero: {
-      badge: "Certified Public Accounting & Tax Excellence (CPA)",
+      badge: "Accounting & Tax Services, 20+ Years of Experience",
       title: "Accounting & Tax Services",
-      titleHighlight: "by CPAs in Bangkok (Si Nakarin)",
+      titleHighlight: "in Bangkok (Si Nakarin)",
       titleEnd: "",
       slogan: "Committed to accurate accounting and tax services for your business security.",
       imageAlt: "KPR ACCOUNTING accounting and tax firm, Si Nakarin, Bangkok",
       subtitle:
-        "Comprehensive bookkeeping, tax planning, financial audit, and company registration by Certified Public Accountants (CPA). Eliminate tax risks and manage your finances with legal precision.",
+        "Bookkeeping, tax filing, tax planning and company registration by a team with 20+ years of accounting experience.",
       ctaConsult: "Get Free Consultation",
       ctaPricing: "View Pricing",
       badgeTitle: "KPR ACCOUNTING",
@@ -522,7 +505,7 @@ export const TRANSLATIONS = {
       values: [
         {
           title: "Professional Credibility",
-          desc: "Led and supervised by Certified Public Accountants (CPA) and veteran accountants with extensive field experience.",
+          desc: "Handled by a team with 20+ years of accounting experience.",
         },
         {
           title: "Dedicated Advisors",
@@ -540,7 +523,7 @@ export const TRANSLATIONS = {
       profileP2:
         "We believe quality financial records serve not just for statutory compliance, but as the single most critical strategic tool for cash flow management, executive decision-making, and financial credibility.",
       profileP3:
-        "With our certified team of CPAs and tax specialists, we provide proactive advisory and rigorous execution strictly in compliance with all relevant Thai commercial laws.",
+        "Our team has 20+ years of accounting and tax experience.",
       taxIdLabel: "Company Registration / Tax ID Number",
       statusLabel: "Professional Status",
       statusVal: "Registered with the Federation of Accounting Professions (TFAC)",
@@ -552,7 +535,7 @@ export const TRANSLATIONS = {
       missionTitle: "Our Mission",
       missionPoints: [
         "Prepare accounting and financial statements under TFRS in compliance with statutory law.",
-        "Implement sound tax planning to maximize legitimate tax incentives without legal exposure.",
+        "Tax planning that fits your business and complies with the law.",
         "Provide accessible, responsive advisory that helps executive management solve complex financial hurdles.",
         "Preserve complete trade secrecy and client data protection backed by strict NDAs and cloud encryption.",
       ],
@@ -570,9 +553,9 @@ export const TRANSLATIONS = {
       scopeTitle: "Service Scope & Detailed Deliverables:",
       trustTitle: "Uncompromising Professional Integrity",
       trustSubtitle:
-        "We execute non-disclosure agreements (NDA) and clear service contracts prior to commencement, overseen directly by Certified Public Accountants.",
+        "We execute non-disclosure agreements (NDA) and clear service contracts prior to commencement, with our team looking after your work closely.",
       ctaTitle: "Need Guidance on Which Service Fits Your Business Best?",
-      ctaSubtitle: "Consult KPR Accounting's CPA team today for a customized, cost-effective solution.",
+      ctaSubtitle: "Consult KPR Accounting's team today for a customized, cost-effective solution.",
       list: [
         {
           id: "accounting",
@@ -638,8 +621,8 @@ export const TRANSLATIONS = {
         {
           id: "audit",
           title: "Audit & Assurance",
-          highlight: "Certified by Licensed CPA",
-          shortDesc: "Annual financial audits performed by Certified Public Accountants (CPA) under Thai Auditing Standards.",
+          highlight: "Audited by CPA",
+          shortDesc: "Annual financial audits performed by Certified Public Accountants (CPA).",
           features: [
             "Annual statutory audits for limited companies and partnerships",
             "Internal control system review and risk assessment",
@@ -682,7 +665,6 @@ export const TRANSLATIONS = {
       title: "Transparent Pricing",
       titleHighlight: "Zero Hidden Fees",
       subtitle: "Select the package tailored to your transaction volume and business scale with clear upfront agreements.",
-      popularBadge: "Most Popular",
       chooseBtn: "Select Package",
       addOnTitle: "Specialized Add-On Services",
       addOnSubtitle: "Complement your monthly plan with custom corporate and secretarial services.",
@@ -693,32 +675,17 @@ export const TRANSLATIONS = {
       packages: [
         {
           name: "SMEs Starter Package",
-          prefix: "",
+          prefix: "From",
           price: "3,000",
           period: "THB / Month",
-          description: "Ideal for startups and small enterprises with up to 30 transaction documents per month.",
+          description: "Starting price for up to 30 documents per month. For more, contact us for a free quote.",
           features: [
             "Complete monthly bookkeeping & reconciliations",
             "Monthly tax filings (P.P.30, P.N.D.1, 3, 53)",
             "Statutory appointment of licensed bookkeeper",
             "Complimentary basic tax consultation",
           ],
-          popular: false,
-        },
-        {
-          name: "Comprehensive Accounting & Tax",
-          prefix: "",
-          price: "4,500",
-          period: "THB / Month",
-          description: "Ideal for growing enterprises, VAT-registered businesses with 31-80 documents per month.",
-          features: [
-            "Monthly bookkeeping and monthly trial balance closing",
-            "All monthly, bi-annual, and annual tax filings",
-            "Executive management financial summary reports",
-            "Annual tax planning to optimize legitimate incentives",
-            "Advisory and documentation support during tax reviews",
-          ],
-          popular: true,
+          note: "* Excludes year-end closing, social security and audit fees",
         },
         {
           name: "Company Incorporation Suite",
@@ -733,7 +700,6 @@ export const TRANSLATIONS = {
             "Complimentary 1 standard company seal",
             "Complimentary first-month tax consultation",
           ],
-          popular: false,
         },
       ],
       addOns: [
@@ -758,7 +724,7 @@ export const TRANSLATIONS = {
         },
         {
           q: "Can we consult on tax matters anytime during the contract?",
-          a: "Yes. Retainer clients may consult our accounting and CPA team via phone or messaging during business hours at no additional charge.",
+          a: "Yes. Retainer clients may consult our accounting team via phone or messaging during business hours at no additional charge.",
         },
       ],
     },
@@ -848,7 +814,7 @@ export const TRANSLATIONS = {
       title: "Get Free Initial Consultation",
       titleHighlight: "Zero Upfront Cost",
       subtitle:
-        "Speak with KPR Accounting's CPA team and tax consultants for project evaluation or quotation. We are at your service every business day.",
+        "Speak with KPR Accounting's team and tax consultants for project evaluation or quotation. We are at your service every business day.",
       formTitle: "Submit Your Inquiry / Request a Proposal",
       nameLabel: "Contact Name or Company Name *",
       namePlaceholder: "Enter your name or company name",
@@ -895,9 +861,9 @@ export const TRANSLATIONS = {
       readMore: "Read more (in Thai)",
     },
     cta: {
-      badge: "CPA Professional Standard",
+      badge: "Free First Consultation",
       title: "Ready to Establish a Secure Accounting & Tax Foundation?",
-      subtitle: "Consult Certified Public Accountants (CPA) and professional advisors with zero initial cost.",
+      subtitle: "Your first consultation is free.",
       consultBtn: "Free Consult / Request Quote",
       callBtn: "Call",
     },
