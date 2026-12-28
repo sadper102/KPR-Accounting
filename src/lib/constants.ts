@@ -17,6 +17,8 @@ export const SITE_CONFIG = {
   address: "735/1 อาคารA ห้องเลขที่ A147-148 ชั้น 1 ถนนศรีนครินทร์ แขวงพัฒนาการ เขตสวนหลวง กรุงเทพมหานคร 10250",
   workingHours: "จันทร์ - ศุกร์: 09:00 - 18:00 น.",
   facebook: "https://www.facebook.com/kpraccounting",
+  // Google Analytics 4 ID. If emptied, no tag loads and no cookie banner shows.
+  gaMeasurementId: "G-R2SRK50PK5" as string,
   fapLicense: "สมาชิกสภาวิชาชีพบัญชี ในพระบรมราชูปถัมภ์",
 };
 

@@ -3,6 +3,7 @@ import { Playfair_Display, Prompt, Inter } from "next/font/google";
 import "./globals.css";
 import { SITE_CONFIG } from "@/lib/constants";
 import { LanguageProvider } from "@/context/LanguageContext";
+import CookieConsent from "@/components/CookieConsent";
 import FloatingContact from "@/components/FloatingContact";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -150,6 +151,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
+          <CookieConsent />
         </LanguageProvider>
       </body>
     </html>

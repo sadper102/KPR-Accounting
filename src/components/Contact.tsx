@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   Phone,
   Mail,
@@ -17,6 +18,7 @@ import {
 } from "lucide-react";
 import ScrollReveal from "./ui/ScrollReveal";
 import Button from "./ui/Button";
+import { trackEvent } from "@/lib/analytics";
 import { SITE_CONFIG } from "@/lib/constants";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -68,6 +70,7 @@ export default function Contact() {
         return;
       }
 
+      trackEvent("generate_lead");
       setSubmitted(true);
       setFormData({
         name: "",
@@ -439,6 +442,13 @@ export default function Contact() {
                         </>
                       )}
                     </Button>
+
+                    <p className="text-xs text-[#64748B] text-center">
+                      {lang === "th" ? "เราใช้ข้อมูลนี้เพื่อติดต่อกลับเท่านั้น อ่าน" : "We use these details only to get back to you. Read our "}
+                      <Link href="/privacy" className="font-semibold text-[#0D2240] underline underline-offset-2">
+                        {t.footer.privacy}
+                      </Link>
+                    </p>
                   </form>
                 )}
 

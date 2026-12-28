@@ -421,6 +421,15 @@ export const TRANSLATIONS = {
       mainServices: "บริการหลัก",
       contactInfo: "ข้อมูลติดต่อ",
       backToTop: "กลับสู่ด้านบน",
+      privacy: "ประกาศความเป็นส่วนตัว",
+      cookieSettings: "ตั้งค่าคุกกี้",
+    },
+    cookies: {
+      title: "เว็บไซต์นี้ใช้คุกกี้",
+      text: "เราขอใช้คุกกี้ของ Google เพื่อดูว่ามีคนใช้เว็บไซต์อย่างไรและวัดผลโฆษณา ถ้าไม่ยอมรับ คุณยังใช้เว็บไซต์ได้ตามปกติ",
+      policyLink: "อ่านประกาศความเป็นส่วนตัว",
+      accept: "ยอมรับ",
+      reject: "ไม่ยอมรับ",
     },
     articles: {
       heading: "บทความที่น่าอ่าน",
@@ -856,6 +865,15 @@ export const TRANSLATIONS = {
       mainServices: "Main Services",
       contactInfo: "Contact Info",
       backToTop: "Back to Top",
+      privacy: "Privacy Notice",
+      cookieSettings: "Cookie settings",
+    },
+    cookies: {
+      title: "This website uses cookies",
+      text: "We would like to use Google cookies to see how the website is used and to measure our ads. The website works normally if you decline.",
+      policyLink: "Read our privacy notice",
+      accept: "Accept",
+      reject: "Decline",
     },
     articles: {
       heading: "Helpful articles (in Thai)",

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowUp, Phone, Mail, MapPin, MessageCircle, Facebook } from "lucide-react";
 import Logo from "./Logo";
 import LanguageSwitcher from "./LanguageSwitcher";
+import { OPEN_COOKIE_SETTINGS } from "@/lib/analytics";
 import { SITE_CONFIG } from "@/lib/constants";
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -151,6 +152,21 @@ export default function Footer() {
             © {new Date().getFullYear()}{" "}
             {lang === "th" ? SITE_CONFIG.companyName : SITE_CONFIG.companyNameEn}
             . All rights reserved.
+          </div>
+
+          <div className="flex items-center gap-4">
+            <Link href="/privacy" className="hover:text-[#C5A059] transition-colors">
+              {t.footer.privacy}
+            </Link>
+            {SITE_CONFIG.gaMeasurementId && (
+              <button
+                type="button"
+                onClick={() => window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS))}
+                className="hover:text-[#C5A059] transition-colors cursor-pointer"
+              >
+                {t.footer.cookieSettings}
+              </button>
+            )}
           </div>
 
           <div className="flex items-center gap-4">

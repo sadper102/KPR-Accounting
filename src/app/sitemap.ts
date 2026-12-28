@@ -4,7 +4,7 @@ import { SITE_CONFIG } from "@/lib/constants";
 
 export const revalidate = 3600;
 
-const PAGES = ["/", "/services", "/pricing", "/about", "/contact", "/workflow", "/articles"];
+const PAGES = ["/", "/services", "/pricing", "/about", "/contact", "/workflow", "/articles", "/privacy"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
