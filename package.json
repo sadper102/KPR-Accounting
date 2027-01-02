@@ -14,8 +14,8 @@
     "framer-motion": "^12.4.7",
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.475.0",
-    "next": "^15.2.0",
-    "nodemailer": "^10.0.13",
+    "next": "^15.5.31",
+    "nodemailer": "^10.6.11",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-markdown": "^10.1.0",
@@ -30,5 +30,10 @@
     "postcss": "^8.5.2",
     "tailwindcss": "^4.0.7",
     "typescript": "^5.7.3"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "$postcss"
+    }
   }
 }
